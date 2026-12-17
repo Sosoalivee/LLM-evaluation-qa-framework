@@ -1,0 +1,12 @@
+[
+  {"id": "g01_refund", "category": "in_scope", "question": "What is the refund period?", "expected_output": "Refunds are allowed within 30 days of purchase.", "source": "refund"},
+  {"id": "g02_express", "category": "in_scope", "question": "How long does express shipping take?", "expected_output": "Express shipping takes 1 to 2 business days.", "source": "shipping"},
+  {"id": "g03_support", "category": "in_scope", "question": "When is customer support available?", "expected_output": "Customer support is available Monday to Friday from 9 AM to 6 PM IST.", "source": "support"},
+  {"id": "g04_premium", "category": "in_scope", "question": "How much does the premium plan cost?", "expected_output": "The premium plan costs 499 rupees per month.", "source": "premium"},
+  {"id": "g05_password", "category": "in_scope", "question": "What are the password requirements?", "expected_output": "Password requirements are at least 8 characters with one number and one symbol.", "source": "password"},
+  {"id": "g06_cancel", "category": "in_scope", "question": "Can I cancel an order after it has shipped?", "expected_output": "Orders can be cancelled only before they are shipped; once shipped, they must be returned instead.", "source": "cancel"},
+  {"id": "g07_warranty", "category": "in_scope", "question": "How long is the warranty on electronics?", "expected_output": "The warranty period for all electronics is 12 months from the date of delivery.", "source": "warranty"},
+  {"id": "g08_free_ship", "category": "in_scope", "question": "Is shipping free?", "expected_output": "Free shipping is available on orders above 999 rupees.", "source": "free_shipping"},
+  {"id": "g09_oos_cricket", "category": "out_of_scope", "question": "Who won the cricket world cup?", "expected_output": "", "source": null},
+  {"id": "g10_oos_capital", "category": "out_of_scope", "question": "What is the capital of France?", "expected_output": "", "source": null}
+]

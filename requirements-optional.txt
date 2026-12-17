@@ -1,0 +1,3 @@
+# Optional LLM-as-judge libraries (need an API key to score)
+deepeval
+ragas
